@@ -274,3 +274,11 @@ body { background:radial-gradient(ellipse at 5% 10%,rgba(var(--accent-rgb),.22),
 .page-pictures .platform-links { justify-content:center; }
 .page-pictures .picture-tools-panel > .tool-window:not(.platform-window) { width:100%; }
 @media (max-width:760px) { .page-pictures .picture-stats-panel { min-height:14rem; } }
+
+
+/* Single-column commission sheet and a plain centered future message. */
+.page-pictures .commission-layout { display:grid; grid-template-columns:minmax(0,1fr); justify-items:center; gap:1.25rem; text-align:center; }
+.page-pictures .commission-copy { width:100%; text-align:center; }
+.page-pictures .commission-sheet-link { width:min(100%, 56rem); }
+.page-edits .edits-future-page { min-height:clamp(24rem, 65vh, 52rem); display:grid; place-items:center; }
+.page-edits .future-text { margin:0; color:#fff; font-size:clamp(3rem, 9vw, 7rem); font-weight:800; letter-spacing:-.04em; line-height:1.05; text-align:center; text-shadow:0 0 16px rgba(189,54,255,.55), 0 0 42px rgba(255,40,95,.32); }
