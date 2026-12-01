@@ -243,3 +243,15 @@ body { background:radial-gradient(ellipse at 5% 10%,rgba(var(--accent-rgb),.22),
 .artwork-link:hover { transform:translateY(-3px); border-color:#e1a3ff; box-shadow:0 0 10px rgba(189,54,255,.42),0 0 22px rgba(189,54,255,.25); }
 .artwork-link:focus-visible { outline:3px solid #ff6c8e; outline-offset:4px; }
 @media (max-width:760px) { .featured-artwork-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+
+
+/* Commission sheet keeps its original portrait shape and full content. */
+.page-pictures .commission-layout { align-items:start; }
+.page-pictures .commission-copy { min-width:0; align-self:start; }
+.page-pictures .commission-text-link { color:#e4a4ff; font-weight:700; text-underline-offset:.2em; }
+.page-pictures .commission-text-link:hover { color:#fff; text-shadow:0 0 10px rgba(189,54,255,.55); }
+.page-pictures .commission-sheet-link { display:block; min-width:0; overflow:hidden; border:1px solid rgba(194,95,255,.72); border-radius:.45rem; background:#08060b; box-shadow:0 0 7px rgba(189,54,255,.26),0 0 16px rgba(189,54,255,.14); transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease; }
+.page-pictures .commission-sheet-link img { display:block; width:100%; height:auto; object-fit:contain; object-position:center; }
+.page-pictures .commission-sheet-link:hover { transform:translateY(-2px); border-color:#e1a3ff; box-shadow:0 0 11px rgba(189,54,255,.4),0 0 22px rgba(189,54,255,.22); }
+.page-pictures .commission-sheet-link:focus-visible { outline:3px solid #ff6c8e; outline-offset:4px; }
+@media (max-width:760px) { .page-pictures .commission-layout { grid-template-columns:minmax(0,1fr); } }
