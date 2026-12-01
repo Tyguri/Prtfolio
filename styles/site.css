@@ -212,3 +212,7 @@ body { background:radial-gradient(ellipse at 5% 10%,rgba(var(--accent-rgb),.22),
 /* Portrait artwork fills the Noa window without changing its aspect ratio. */
 .noa-artwork { align-self:center; width:100%; height:auto; aspect-ratio:2160 / 2789; min-height:0; padding:0; overflow:hidden; background:#b2eafa; }
 .noa-artwork img { display:block; width:100%; height:auto; object-fit:contain; object-position:center; border-radius:inherit; }
+
+/* Give the portrait and introduction copy independent, non-overlapping columns. */
+.page-pictures .intro { grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr); gap:clamp(1.25rem,3vw,2rem); align-items:center; }
+@media (max-width:760px) { .page-pictures .intro { grid-template-columns:minmax(0,1fr); } }
