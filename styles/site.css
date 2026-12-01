@@ -218,3 +218,8 @@ body { background:radial-gradient(ellipse at 5% 10%,rgba(var(--accent-rgb),.22),
 @media (max-width:760px) { .page-pictures .intro { grid-template-columns:minmax(0,1fr); } }
 
 .noa-artwork { margin:0; }
+
+/* Float the Pictures introduction copy in its own inset window. */
+.page-pictures .intro { grid-template-columns:minmax(0,.82fr) minmax(0,1fr); gap:clamp(1.5rem,3vw,2rem); }
+.page-pictures .intro > .copy { align-self:center; min-width:0; padding:clamp(1rem,2vw,1.5rem); border:1px solid rgba(194,95,255,.62); border-radius:.5rem; background:linear-gradient(145deg,rgba(189,54,255,.075),rgba(16,11,21,.96) 52%); box-shadow:0 0 7px rgba(189,54,255,.22),0 0 16px rgba(189,54,255,.12),inset 0 0 16px rgba(189,54,255,.045); }
+@media (max-width:760px) { .page-pictures .intro { grid-template-columns:minmax(0,1fr); } }
