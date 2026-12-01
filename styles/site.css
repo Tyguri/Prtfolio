@@ -225,7 +225,7 @@ body { background:radial-gradient(ellipse at 5% 10%,rgba(var(--accent-rgb),.22),
 @media (max-width:760px) { .page-pictures .intro { grid-template-columns:minmax(0,1fr); } }
 
 
-/* Square featured artwork previews retain the complete original composition. */
+/* Square featured artwork previews fill each frame edge to edge. */
 .featured-artwork-grid { align-items:start; }
 .artwork-link {
   display:block;
@@ -239,7 +239,7 @@ body { background:radial-gradient(ellipse at 5% 10%,rgba(var(--accent-rgb),.22),
   box-shadow:0 0 7px rgba(189,54,255,.26),0 0 16px rgba(189,54,255,.14);
   transition:transform .18s ease, box-shadow .18s ease, border-color .18s ease;
 }
-.artwork-link img { display:block; width:100%; height:100%; object-fit:contain; }
+.artwork-link img { display:block; width:100%; height:100%; object-fit:cover; object-position:center; }
 .artwork-link:hover { transform:translateY(-3px); border-color:#e1a3ff; box-shadow:0 0 10px rgba(189,54,255,.42),0 0 22px rgba(189,54,255,.25); }
 .artwork-link:focus-visible { outline:3px solid #ff6c8e; outline-offset:4px; }
 @media (max-width:760px) { .featured-artwork-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
