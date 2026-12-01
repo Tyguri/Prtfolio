@@ -290,3 +290,9 @@ body { background:radial-gradient(ellipse at 5% 10%,rgba(var(--accent-rgb),.22),
 .page-home .home-character-art { align-self:center; display:grid; place-items:center; width:100%; aspect-ratio:1244 / 1264; min-height:0; margin:0; padding:0; overflow:visible; border:0; border-radius:0; background:none; box-shadow:none; }
 .page-home .home-character-art img { display:block; width:100%; height:auto; max-height:34rem; object-fit:contain; object-position:center bottom; }
 @media (max-width:760px) { .page-home .home-character-art { min-height:0; } .page-hero-title { font-size:clamp(2.4rem,11vw,3.8rem); } }
+
+
+/* Switch the logo to vivid magenta on the red-accent pages. */
+.page-home .site-logo,
+.page-animation .site-logo,
+.page-clothing .site-logo { filter:hue-rotate(312deg) saturate(1.35) !important; }
