@@ -282,3 +282,11 @@ body { background:radial-gradient(ellipse at 5% 10%,rgba(var(--accent-rgb),.22),
 .page-pictures .commission-sheet-link { width:min(100%, 56rem); }
 .page-edits .edits-future-page { min-height:clamp(24rem, 65vh, 52rem); display:grid; place-items:center; }
 .page-edits .future-text { margin:0; color:#fff; font-size:clamp(3rem, 9vw, 7rem); font-weight:800; letter-spacing:-.04em; line-height:1.05; text-align:center; text-shadow:0 0 16px rgba(189,54,255,.55), 0 0 42px rgba(255,40,95,.32); }
+
+
+/* Display typography for the portfolio's main page headings. */
+.page-hero-title { display:table; max-width:100%; margin-bottom:1.15rem; color:#fff; background:linear-gradient(100deg,#fff 4%,#ff91b5 48%,#d99cff 100%); background-clip:text; -webkit-text-fill-color:transparent; letter-spacing:-.055em; font-weight:900; filter:drop-shadow(0 4px 13px rgba(255,57,125,.22)); }
+.page-hero-title::after { content:""; display:block; width:clamp(4rem,35%,8rem); height:.12em; margin-top:.22em; border-radius:999px; background:linear-gradient(90deg,#ff397d,#c65bff); box-shadow:0 0 14px rgba(255,57,125,.4); }
+.page-home .home-character-art { display:flex; align-items:center; justify-content:center; min-height:300px; margin:0; padding:0; overflow:hidden; border-style:solid; border-radius:.65rem; background:radial-gradient(ellipse at 50% 75%,rgba(189,54,255,.15),rgba(12,9,16,.96) 74%); }
+.page-home .home-character-art img { display:block; width:100%; height:auto; max-height:34rem; object-fit:contain; object-position:center bottom; }
+@media (max-width:760px) { .page-home .home-character-art { min-height:220px; } .page-hero-title { font-size:clamp(2.4rem,11vw,3.8rem); } }
