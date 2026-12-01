@@ -210,5 +210,5 @@ body { background:radial-gradient(ellipse at 5% 10%,rgba(var(--accent-rgb),.22),
 .gender-symbol-shadow { transform:translate(1px,1px); }
 
 /* Portrait artwork fills the Noa window without changing its aspect ratio. */
-.noa-artwork { aspect-ratio:2160 / 2789; min-height:0; padding:0; overflow:hidden; background:#b2eafa; }
-.noa-artwork img { display:block; width:100%; height:100%; object-fit:contain; object-position:center; border-radius:inherit; }
+.noa-artwork { align-self:center; width:100%; height:auto; aspect-ratio:2160 / 2789; min-height:0; padding:0; overflow:hidden; background:#b2eafa; }
+.noa-artwork img { display:block; width:100%; height:auto; object-fit:contain; object-position:center; border-radius:inherit; }
