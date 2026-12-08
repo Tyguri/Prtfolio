@@ -300,6 +300,6 @@ body { background:radial-gradient(ellipse at 5% 10%,rgba(var(--accent-rgb),.22),
 
 /* Home facts include the Czech nationality and its transparent waving flag. */
 .page-home .facts { grid-template-columns:repeat(5,minmax(0,1fr)); }
-.page-home .facts dd { display:flex; align-items:center; gap:.38rem; }
-.czech-flag { display:inline-block; width:1.75rem; height:auto; flex:0 0 auto; vertical-align:-.18em; filter:drop-shadow(0 1px 2px rgba(0,0,0,.4)); }
+.page-home .facts dd { display:flex; align-items:center; gap:.38rem; white-space:nowrap; }
+.czech-flag { display:inline-block; width:2.1rem; height:auto; aspect-ratio:3 / 2; flex:0 0 auto; vertical-align:-.18em; filter:drop-shadow(0 1px 2px rgba(0,0,0,.4)); }
 @media (max-width:1000px) { .page-home .facts { grid-template-columns:repeat(2,minmax(0,1fr)); } }
