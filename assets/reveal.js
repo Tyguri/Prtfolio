@@ -3,7 +3,7 @@
   if (!page || page.classList.contains("page-animation") || !("IntersectionObserver" in window) || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 
   const targets = new Set(document.querySelectorAll(
-    ".page > section:not(.destination-grid), .page > .destination-grid > *, .page.edits-future-page, .page .card-grid > *, .page .tool-grid > .tool-card"
+    ".page > .intro > *, .page > .two-column > *, .page > section:not(.intro):not(.two-column):not(.commission-panel), .page > section > .card-grid > *, .page > section.commission-panel .commission-layout > *, .page .tool-grid > .tool-card, .page.edits-future-page > *"
   ));
   if (!targets.size) return;
 
