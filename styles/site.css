@@ -303,3 +303,22 @@ body { background:radial-gradient(ellipse at 5% 10%,rgba(var(--accent-rgb),.22),
 .page-home .facts dd { display:flex; align-items:center; gap:.38rem; white-space:nowrap; }
 .czech-flag { display:inline-block; width:2.1rem; height:auto; aspect-ratio:3 / 2; flex:0 0 auto; vertical-align:-.18em; filter:drop-shadow(0 1px 2px rgba(0,0,0,.4)); }
 @media (max-width:1000px) { .page-home .facts { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+
+
+/* Restrained entrance and scroll reveals, only on the Animation page. */
+.page-animation.motion-enabled [data-motion] {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 520ms ease, transform 620ms cubic-bezier(.2,.7,.2,1);
+}
+.page-animation.motion-enabled [data-motion].is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+.page-animation.motion-enabled .card-grid.three > [data-motion]:nth-child(2) { transition-delay: 80ms; }
+.page-animation.motion-enabled .card-grid.three > [data-motion]:nth-child(3) { transition-delay: 160ms; }
+.page-animation.motion-enabled .video-card-grid > [data-motion]:nth-child(2) { transition-delay: 80ms; }
+.page-animation.motion-enabled .video-card-grid > [data-motion]:nth-child(3) { transition-delay: 160ms; }
+@media (prefers-reduced-motion: reduce) {
+  .page-animation.motion-enabled [data-motion] { opacity: 1; transform: none; transition: none; }
+}
