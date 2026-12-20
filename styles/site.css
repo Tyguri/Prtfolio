@@ -345,3 +345,8 @@ body { background:radial-gradient(ellipse at 5% 10%,rgba(var(--accent-rgb),.22),
 @media (prefers-reduced-motion: reduce) {
   .motion-enabled:not(.page-animation) [data-motion] { opacity: 1; transform: none; transition: none; }
 }
+
+
+/* On the Pictures page, stage the initially visible info panels after the intro. */
+.page-pictures.motion-enabled .two-column > [data-motion]:nth-child(1) { transition-delay: 680ms; }
+.page-pictures.motion-enabled .two-column > [data-motion]:nth-child(2) { transition-delay: 980ms; }
