@@ -309,7 +309,7 @@ body { background:radial-gradient(ellipse at 5% 10%,rgba(var(--accent-rgb),.22),
 .page-animation.motion-enabled [data-motion] {
   opacity: 0;
   transform: translateY(16px);
-  transition: opacity 680ms ease, transform 760ms cubic-bezier(.2,.7,.2,1);
+  transition: opacity 520ms ease, transform 620ms cubic-bezier(.2,.7,.2,1);
 }
 .page-animation.motion-enabled [data-motion].is-visible {
   opacity: 1;
@@ -328,7 +328,7 @@ body { background:radial-gradient(ellipse at 5% 10%,rgba(var(--accent-rgb),.22),
 .motion-enabled:not(.page-animation) [data-motion] {
   opacity: 0;
   transform: translateY(16px);
-  transition: opacity 520ms ease, transform 620ms cubic-bezier(.2,.7,.2,1);
+  transition: opacity 680ms ease, transform 760ms cubic-bezier(.2,.7,.2,1);
 }
 .motion-enabled:not(.page-animation) [data-motion].is-visible {
   opacity: 1;
