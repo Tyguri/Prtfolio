@@ -309,7 +309,7 @@ body { background:radial-gradient(ellipse at 5% 10%,rgba(var(--accent-rgb),.22),
 .page-animation.motion-enabled [data-motion] {
   opacity: 0;
   transform: translateY(16px);
-  transition: opacity 520ms ease, transform 620ms cubic-bezier(.2,.7,.2,1);
+  transition: opacity 680ms ease, transform 760ms cubic-bezier(.2,.7,.2,1);
 }
 .page-animation.motion-enabled [data-motion].is-visible {
   opacity: 1;
@@ -336,9 +336,12 @@ body { background:radial-gradient(ellipse at 5% 10%,rgba(var(--accent-rgb),.22),
 }
 .motion-enabled:not(.page-animation) .card-grid > [data-motion]:nth-child(2),
 .motion-enabled:not(.page-animation) .destination-grid > [data-motion]:nth-child(2),
-.motion-enabled:not(.page-animation) .tool-grid > [data-motion]:nth-child(2) { transition-delay: 80ms; }
+.motion-enabled:not(.page-animation) .tool-grid > [data-motion]:nth-child(2) { transition-delay: 180ms; }
 .motion-enabled:not(.page-animation) .card-grid > [data-motion]:nth-child(3),
-.motion-enabled:not(.page-animation) .tool-grid > [data-motion]:nth-child(3) { transition-delay: 160ms; }
+.motion-enabled:not(.page-animation) .tool-grid > [data-motion]:nth-child(3) { transition-delay: 360ms; }
+.motion-enabled:not(.page-animation) .intro > [data-motion]:nth-child(2),
+.motion-enabled:not(.page-animation) .two-column > [data-motion]:nth-child(2),
+.motion-enabled:not(.page-animation) .commission-layout > [data-motion]:nth-child(2) { transition-delay: 180ms; }
 @media (prefers-reduced-motion: reduce) {
   .motion-enabled:not(.page-animation) [data-motion] { opacity: 1; transform: none; transition: none; }
 }
