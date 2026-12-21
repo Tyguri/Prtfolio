@@ -388,3 +388,9 @@ body.page-pictures > .site-header { background:#08050b !important; background-im
 body.page-pictures .panel,
 body.page-pictures .tool-window,
 body.page-pictures .stat-window { border-color:#e52cff; box-shadow:0 0 8px rgba(229,44,255,.55),0 0 24px rgba(189,54,255,.34),inset 0 0 18px rgba(189,54,255,.075); }
+
+
+/* Slightly thicker neon frames for the Pictures panels. */
+body.page-pictures .panel,
+body.page-pictures .tool-window,
+body.page-pictures .stat-window { border-width:2px; box-shadow:0 0 10px rgba(229,44,255,.62),0 0 28px rgba(189,54,255,.4),inset 0 0 18px rgba(189,54,255,.08); }
