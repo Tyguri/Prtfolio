@@ -377,4 +377,4 @@ body.page-pictures .tool-card { background:#100b15; }
 
 /* The Pictures hero and its copy stay opaque over the scrolling artwork. */
 body.page-pictures main.page > section.intro.panel,
-body.page-pictures main.page > section.intro.panel > .copy { background:#100b15 !important; background-image:none !important; }
+body.page-pictures main.page > section.intro.panel > .copy { background:#08050b !important; background-image:none !important; }
