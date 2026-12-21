@@ -404,3 +404,7 @@ body.page-home .panel,body.page-animation .panel,body.page-pictures .panel,body.
 body.page-home .tool-window,body.page-animation .tool-window,body.page-pictures .tool-window,body.page-clothing .tool-window,body.page-edits .tool-window,
 body.page-home .stat-window,body.page-animation .stat-window,body.page-pictures .stat-window,body.page-clothing .stat-window,body.page-edits .stat-window { border-width:2px; border-color:color-mix(in srgb,var(--accent) 82%,white); background-color:#0b0710; box-shadow:0 0 10px rgba(var(--accent-rgb),.58),0 0 26px rgba(var(--accent-rgb),.36),inset 0 0 18px rgba(var(--accent-rgb),.075); }
 body.page-home > .site-header,body.page-animation > .site-header,body.page-pictures > .site-header,body.page-clothing > .site-header,body.page-edits > .site-header { border:2px solid color-mix(in srgb,var(--accent) 82%,white); border-radius:0 0 .45rem .45rem; background-color:#0b0710; box-shadow:0 0 10px rgba(var(--accent-rgb),.62),0 0 26px rgba(var(--accent-rgb),.38),inset 0 0 18px rgba(var(--accent-rgb),.075); }
+
+
+/* Keep the top navigation as an opaque bar with a neon underline only. */
+body.page-home > .site-header,body.page-animation > .site-header,body.page-pictures > .site-header,body.page-clothing > .site-header,body.page-edits > .site-header { border:0; border-bottom:2px solid color-mix(in srgb,var(--accent) 82%,white); border-radius:0; background-color:#0b0710; box-shadow:0 7px 18px -10px rgba(var(--accent-rgb),.85),inset 0 -1px 8px rgba(var(--accent-rgb),.14); }
