@@ -471,3 +471,7 @@ body.page-home > .site-header,body.page-animation > .site-header,body.page-pictu
 .home-about-art { margin-bottom:clamp(1rem,2.5vw,1.75rem); }
 
 .home-about-copy p { font-size:1.08rem; font-weight:600; line-height:1.7; }
+
+
+/* Give the last navigation item breathing room from the header edge. */
+.site-nav { padding-inline-end: .75rem; }
