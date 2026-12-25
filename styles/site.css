@@ -446,3 +446,5 @@ body.page-home > .site-header,body.page-animation > .site-header,body.page-pictu
 
 .home-animation-previews { grid-template-columns:1fr; }
 .home-animation-window { width:100%; aspect-ratio:16 / 9; }
+
+.home-section-grid { align-items:stretch; }
