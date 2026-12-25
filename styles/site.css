@@ -448,3 +448,22 @@ body.page-home > .site-header,body.page-animation > .site-header,body.page-pictu
 .home-animation-window { width:100%; aspect-ratio:16 / 9; }
 
 .home-section-grid { align-items:stretch; }
+
+
+.home-animation-window:nth-child(odd), .home-artwork-link:nth-child(odd) {
+  border-color:rgba(194,95,255,.82);
+  box-shadow:0 0 8px rgba(189,54,255,.32),0 0 18px rgba(189,54,255,.18),inset 0 0 16px rgba(189,54,255,.05);
+}
+.home-animation-window:nth-child(even), .home-artwork-link:nth-child(even) {
+  border-color:rgba(255,67,124,.84);
+  box-shadow:0 0 8px rgba(255,38,106,.32),0 0 18px rgba(255,38,106,.18),inset 0 0 16px rgba(255,38,106,.05);
+}
+.home-about-section { display:grid; grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr); align-items:center; gap:clamp(1.25rem,3vw,2.25rem); overflow:hidden; }
+.home-about-art { display:block; width:100%; height:auto; max-height:760px; object-fit:contain; object-position:center; background:transparent; }
+.home-about-copy { min-width:0; }
+.home-about-copy h2 { margin-bottom:.8rem; font-size:clamp(2rem,4vw,3rem); }
+.home-about-copy p:last-child { margin-bottom:0; }
+@media (max-width:760px) {
+  .home-about-section { grid-template-columns:1fr; }
+  .home-about-art { max-height:560px; }
+}
