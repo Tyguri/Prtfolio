@@ -420,3 +420,18 @@ body.page-home > .site-header,body.page-animation > .site-header,body.page-pictu
 .home-artwork-link:hover { transform:translateY(-2px); border-color:#e1a3ff; box-shadow:0 0 11px rgba(189,54,255,.40),0 0 24px rgba(189,54,255,.22); }
 .home-artwork-link:focus-visible { outline:3px solid #ff6c8e; outline-offset:4px; }
 @media (max-width:760px) { .home-animation-previews { grid-template-columns:1fr; } }
+
+
+/* Keep the home previews inside their matching section panels. */
+.home-content-section { display:grid; gap:var(--space); }
+.home-content-heading { display:flex; align-items:flex-end; justify-content:space-between; gap:1rem; }
+.home-content-heading h2 { margin-bottom:.45rem; }
+.home-content-heading p { margin-bottom:0; color:var(--muted); }
+.home-content-heading .text-action { flex:0 0 auto; margin:0; }
+.home-animation-previews { margin-top:0; }
+.home-artwork-gallery { width:100%; }
+.home-artwork-link { width:fit-content; max-width:100%; }
+@media (max-width:760px) {
+  .home-content-heading { align-items:flex-start; flex-direction:column; }
+  .home-content-heading .text-action { margin-top:.15rem; }
+}
