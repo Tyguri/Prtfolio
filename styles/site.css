@@ -467,3 +467,5 @@ body.page-home > .site-header,body.page-animation > .site-header,body.page-pictu
   .home-about-section { grid-template-columns:1fr; }
   .home-about-art { max-height:560px; }
 }
+
+.home-about-art { margin-bottom:clamp(1rem,2.5vw,1.75rem); }
